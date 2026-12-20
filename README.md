@@ -21,6 +21,5 @@ Full results (NAND, NOR, width sweep): `results/power_gating_comparison.xlsx`
 
 ## Files
 - `circuits/` – LTspice schematics (.asc), with and without power gating
-- `models/` – 180 nm MOSFET models
 - `results/` – comparison table and screenshots
 
